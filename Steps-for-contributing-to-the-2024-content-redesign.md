@@ -18,7 +18,9 @@ Here’s how CivicActioners can contribute to the content redesign of accessibil
 ## Edit your page
 
 10. Edit the content of your page:
-    - Be sure to include the `title` and `description`. 
+    - Be sure to include the `title` and `description`:
+      - the content of `title` appears in both `<h1>` and `<title>` and can’t be separated at this time
+      - the content of `description` appears in `<meta name="description">` which is important for search results
     - Ensure that you update the page’s structure according to the **Format** instructions. 
     - Edit the main content according to the **Recommendations**. 
     - Note that these are suggestions, so if you want to go a different way with your page edits, that’s fine. The team is happy to discuss in the #accessibility channel if you have questions or want some guidance. 
