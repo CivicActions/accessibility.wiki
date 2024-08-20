@@ -40,7 +40,7 @@ Follow this workflow **when edits require content/marketing review** (reorganizi
 
 ## 5. Publish your changes
 - **GitHub:** Merge the approved pull request
-- **Google Doc:** in the #accessibility channel, post a link to your Google doc in the #accessibility channel for someone to publish for you
+- **Google Doc:** in the #accessibility channel, post a link to your document for someone to publish for you
 
 [1]: https://docs.google.com/spreadsheets/d/1FvLXlp5ZodR-lYS9R3p4Di8QzgnN5MyWfuatBEzdc64/edit?gid=2050822029#gid=2050822029
 [2]: https://docs.google.com/document/d/1VHMGNJG1ikf0RvhxdjS9Zn6hvrIDgLr_HdbTBOFro8U/edit#heading=h.ka5z7dzb13ty
