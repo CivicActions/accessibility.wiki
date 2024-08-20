@@ -35,9 +35,16 @@ Here’s how CivicActioners can contribute to the content redesign of accessibil
 
 14. Submit a pull request to update your page: 
     - If you have drafted your changes in Google Docs, you will need to Edit the page in GitHub and use Markdown to update it to match your your draft.
-    - You can do this by going to the original page, and clicking on “Help improve this page”.
+    - You can do this by going to the original page, and clicking on “Help improve this page” at the bottom of the page.
+    - This will take you directly to GitHub. You must make your edits using Markdown. [This Markdown cheat sheet](https://www.markdownguide.org/cheat-sheet/) can help you with proper syntax  
     - Use the Preview tab to see how your edits will render.
-    - Then commit your changes and submit a pull request.
+    - When you have completed your edits, commit your changes using the green "Commit changes" button in the top right. This will create a branch with your changes.
+    - In the modal that pops up, you can leave the default commit message or add a more detailed message about what has changed. Then click "Propose changes" to open the pull request page.
+    - On this page you can choose to create a draft pull request. This is helpful if you are making multiple pages and the PR is not yet ready to be reviewed.
+    - When the PR is created, the GitHub actions will begin. This will check for readability, typos, formatting, etc.
+    - If errors are found that you need to fix (e.g. '-' instead of '*' for lists is flagged), click on your branch link at the top of the pull request page.
+    - Navigate through the repo to the page you are updating
+    - Make the necessary updates and then click "Commit changes". This will automatically add the new changes to the same branch as your previous updates.
 
 [1]: https://docs.google.com/spreadsheets/d/1FvLXlp5ZodR-lYS9R3p4Di8QzgnN5MyWfuatBEzdc64/edit?gid=2050822029#gid=2050822029
 [2]: https://docs.google.com/document/d/1VHMGNJG1ikf0RvhxdjS9Zn6hvrIDgLr_HdbTBOFro8U/edit#heading=h.ka5z7dzb13ty
