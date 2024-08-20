@@ -35,7 +35,7 @@ Follow this workflow **when edits require content/marketing review** (reorganizi
 ## 4. Send your page for review
 - When you are ready to share your edits, please tag **Adrian** or **Jordan** (design) to review: 
   - **Github:** Open a pull request and tag reviewers
-  - **Google Doc:** Add a comment to tag reviewers
+  - **Google Doc:** Add a comment to tag reviewers or ping them in the #accessibility channel
 - Update your draft with any changes and then ask **Marissa** (marketing) to review.
 
 ## 5. Publish your changes
